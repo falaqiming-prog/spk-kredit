@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "name": "Admin Utama",
+        "email": "admin@spk.local",
+        "email_verified_at": null,
+        "phone": "0000",
+        "role": "admin",
+        "created_at": "2026-04-03T22:32:55.000000Z",
+        "updated_at": "2026-04-03T22:32:55.000000Z"
+    },
+    {
+        "id": 2,
+        "name": "Sams Falaq",
+        "email": "0882006422538@nasabah.spk",
+        "email_verified_at": null,
+        "phone": "0882006422538",
+        "role": "nasabah",
+        "created_at": "2026-04-03T22:34:31.000000Z",
+        "updated_at": "2026-04-03T22:34:31.000000Z"
+    },
+    {
+        "id": 3,
+        "name": "Raja Fahd Saefudin",
+        "email": "0882006422345@nasabah.spk",
+        "email_verified_at": null,
+        "phone": "0882006422345",
+        "role": "nasabah",
+        "created_at": "2026-04-03T23:08:21.000000Z",
+        "updated_at": "2026-04-03T23:08:21.000000Z"
+    },
+    {
+        "id": 4,
+        "name": "Adhimas Bima",
+        "email": "0882106924538@nasabah.spk",
+        "email_verified_at": null,
+        "phone": "0882106924538",
+        "role": "nasabah",
+        "created_at": "2026-04-04T03:20:04.000000Z",
+        "updated_at": "2026-04-04T03:20:04.000000Z"
+    },
+    {
+        "id": 5,
+        "name": "Sawit",
+        "email": "089670503450@nasabah.spk",
+        "email_verified_at": null,
+        "phone": "089670503450",
+        "role": "nasabah",
+        "created_at": "2026-04-04T03:46:49.000000Z",
+        "updated_at": "2026-04-04T03:46:49.000000Z"
+    },
+    {
+        "id": 6,
+        "name": "Admin",
+        "email": "admin@spk.kredit",
+        "email_verified_at": null,
+        "phone": "081234567890",
+        "role": "admin",
+        "created_at": "2026-04-08T15:00:29.000000Z",
+        "updated_at": "2026-04-08T15:00:29.000000Z"
+    },
+    {
+        "id": 7,
+        "name": "falaq",
+        "email": "0882006422539@nasabah.spk",
+        "email_verified_at": null,
+        "phone": "0882006422539",
+        "role": "nasabah",
+        "created_at": "2026-04-08T15:26:10.000000Z",
+        "updated_at": "2026-04-08T15:26:10.000000Z"
+    }
+]
